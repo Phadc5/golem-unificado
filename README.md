@@ -78,9 +78,15 @@ Studio e TTS trabalham juntos como um ecossistema: os alertas do TTS aparecem na
 
 ## ⬇️ Como instalar
 
-1. Baixe o pacote da versão atual em [`atualizacoes/`](atualizacoes/) — é o arquivo `.zip.b64`, o mesmo pacote codificado que o aplicativo usa para se atualizar sozinho.
-2. Quem já tem o Golem Unificado não precisa baixar nada: ele percebe a versão nova, avisa no meio da tela e se atualiza sozinho.
-3. Na primeira abertura, escolha Studio, TTS ou Bot. Se faltar um módulo, toque em **Instalar** no cartão dele.
+### 📥 [**BAIXAR O INSTALADOR DO GOLEM UNIFICADO**](https://raw.githubusercontent.com/Phadc5/golem-unificado/main/instalador/InstalarGolemUnificado.bat)
+
+1. 📥 Clique no link acima e baixe o **instalador** (`InstalarGolemUnificado.bat`, um arquivo só).
+2. ▶️ Clique duas vezes nele no seu Windows e aperte **Instalar agora**. Ele baixa a versão atual deste repositório, confere o tamanho e o SHA-256, instala em `%USERPROFILE%\GolemUnificado` preservando sua configuração e cria o atalho **Golem Unificado** na Área de Trabalho, com ícone.
+3. 🛡️ Se aparecer a tela azul do Windows, siga o passo a passo do [aviso abaixo](#️-aviso-do-windows-na-primeira-instalação-smartscreen): **Mais informações → Executar assim mesmo**. Só na primeira instalação.
+4. 🔴🟣 Abra o **Golem Unificado** e escolha Studio, TTS ou Bot. Se faltar um módulo, toque em **Instalar** no cartão dele.
+5. 🟢 Precisa do Node.js (grátis); se não tiver, o instalador instala pelo winget. A biblioteca do TikTok também é instalada na hora. Nenhuma chave vai no instalador.
+
+> ✅ Depois da primeira instalação, **você não instala mais nada na mão**: as atualizações chegam sozinhas por este repositório, como explicado a seguir. Quem já tem o Golem Unificado não precisa baixar o instalador de novo.
 
 ## 🔄 Como funciona a atualização automática
 
